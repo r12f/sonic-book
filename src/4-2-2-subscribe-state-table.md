@@ -78,4 +78,4 @@ void SubscriberStateTable::pops(deque<KeyOpFieldsValuesTuple> &vkco, const strin
 [SONiCArch]: https://github.com/sonic-net/SONiC/wiki/Architecture
 [SONiCSWSS]: https://github.com/sonic-net/sonic-swss
 [SONiCSWSSCommon]: https://github.com/sonic-net/sonic-swss-common
-[RedisKeyspace]: https://redis.io/docs/manual/keyspace-notifications/
+[RedisKeyspace]: https://redis.io/docs/latest/develop/pubsub/keyspace-notifications/

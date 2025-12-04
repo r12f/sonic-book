@@ -60,5 +60,5 @@ void swss::NotificationConsumer::subscribe()
 [SONiCArch]: https://github.com/sonic-net/SONiC/wiki/Architecture
 [SONiCSWSS]: https://github.com/sonic-net/sonic-swss
 [SONiCSWSSCommon]: https://github.com/sonic-net/sonic-swss-common
-[RedisKeyspace]: https://redis.io/docs/manual/keyspace-notifications/
-[RedisClientHandling]: https://redis.io/docs/reference/clients/
+[RedisKeyspace]: https://redis.io/docs/latest/develop/pubsub/keyspace-notifications/
+[RedisClientHandling]: https://redis.io/docs/latest/develop/clients/
