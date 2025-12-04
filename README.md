@@ -10,35 +10,35 @@ Version: [English](https://r12f.com/sonic-book/en/) | [Chinese, WIP](https://r12
 > 
 > -- from [SONiC Foundation](https://sonicfoundation.dev/)
 
-You might be interested in SONiC because it is powerful enough to suite your need, or maybe it looks pratical and promising enough due to the usage of Azure, or maybe its architecture is flexiable enough to allows you easily extend and satify your needs. However, you might found yourself lost in the ocean of documents and code - either because the documents being too high level and not hands-on enough or being too deep on each specific feature such as all the High Level Design docs. And now wondering how and where to actually start.
+You might be interested in SONiC because it's powerful enough to suit your needs, because its use in Azure makes it practical and promising, or because its architecture is flexible and easy to extend. However, you may find yourself lost in the sea of documentation and code — either because the documentation is too high-level and not hands-on, or because it goes deep into specific features such as High Level Design documents. You may be wondering where and how to start.
 
-If you are in this situation, then this book is for you.
+If so, this book is for you.
 
-"Getting Started with SONiC" is a book that intended to help people actually getting started on [SONiC](https://sonicfoundation.dev/). It contains a series of tutorials that will guide you through the process of building a SONiC image, deploying it on a switch or virtually, and using it to do some basic network operations to get hands on, as well as introducing the high level architecture, code base, and typical workflows to help you understand how it works internally and get started on development.
+"Getting Started with SONiC" is a book intended to help people get started with [SONiC](https://sonicfoundation.dev/). It contains tutorials that guide you through building a SONiC image, deploying it on hardware or virtually, and performing basic network operations to gain hands-on experience. The book also introduces the high-level architecture, codebase, and typical workflows to help you understand the internals and begin development.
 
-If you like this book, please help give it a star, or join the effort of authoring, bug fixing or translations by submitting PRs.
+If you find this book useful, please star the repository or contribute by submitting PRs for content, bug fixes, or translations.
 
 ## How to build
 
 ### Prerequisites
 
-1. Install `just` by following the [installation guide](https://github.com/casey/just#installation). We use `just` instead of `make`, because it is easier to manage and use.
-2. Install powershell by following the [installation guide](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-linux?view=powershell-7.3). This is because we use powershell as our make file script engine, so we can run our book on any platform.
-3. Run `just init` for installing mdbook and related pluins. This is one time initialization.
+1. Install `just` by following the [installation guide](https://github.com/casey/just#installation). We use `just` instead of `make` because it is easier to manage and use.
+2. Install PowerShell by following the [installation guide](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-linux?view=powershell-7.3). We use PowerShell as our scripting engine so the build can run on any platform.
+3. Run `just init` to install mdBook and related plugins. This is a one-time initialization step.
 
 ### Build
 
-Simply run `just build` to build the book. The output will be in `book` folder.
+Run `just build` to build the book. The output will be in the `book/` folder.
 
 ### Serve
 
 Run `just serve` to serve the book locally. You can then visit `http://localhost:3000` to view the book.
 
-If we need to serve the book with specific translation, we can run `just po-serve <lang>`. For example, `just po-serve en` will serve the book in English.
+If you need to serve the book in a specific translation, run `just po-serve <lang>`. For example, `just po-serve en` will serve the book in English.
 
-## Acknowledgement
+## Acknowledgements
 
-Huge thanks to the following friends for their help and contribution, without you there would be no this book!
+Huge thanks to the following contributors; without you, this book would not exist!
 
 [@bingwang-ms](https://github.com/bingwang-ms)
 

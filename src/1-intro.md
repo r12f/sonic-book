@@ -2,7 +2,7 @@
 
 ## Why SONiC?
 
-We know that switches have their own operating systems for configuration, monitoring and so on. However, since the first switch was introduced in 1986, despite ongoing development by various vendors, there are still some issues, such as:
+We know that switches have their own operating systems for configuration, monitoring, and similar tasks. Since the first switch was introduced in 1986, even with ongoing development by various vendors, there are still issues such as:
 
 1. Closed ecosystem: Non-open source systems primarily support proprietary hardware and are not compatible with devices from other vendors.
 2. Limited use cases: It is difficult to use the same system to support complex and diverse scenarios in large-scale data centers.
@@ -16,22 +16,22 @@ To address these issues, Microsoft initiated the SONiC open-source project in 20
 SONiC is an open-source network operating system (NOS) developed by Microsoft based on Debian. It is designed with three core principles:
 
 1. **Hardware and software decoupling**: SONiC abstracts hardware operations through the Switch Abstraction Interface (SAI), enabling SONiC to support multiple hardware platforms. SAI defines this abstraction layer, which is implemented by various vendors.
-2. **Microservices with Docker containers**: The main functionalities of SONiC are divided into individual Docker containers. Unlike traditional network operating systems, upgrading the system can be done by upgrading specific containers without the need for a complete system upgrade or restart. This allows for easy upgrades, maintenance, and supports rapid development and iteration.
+2. **Microservices with Docker containers**: The main functionalities of SONiC are divided into individual Docker containers. Unlike traditional network operating systems, upgrading the system can be done by upgrading specific containers without the need for a complete system upgrade or restart. This allows for easy upgrades and maintenance, and supports rapid development and iteration.
 3. **Redis as a central database for service decoupling**: The configuration and status of most services are stored in a central Redis database. This enables seamless collaboration between services (data storage and pub/sub) and provides a unified method for operating and querying various services without concerns about data loss or protocol compatibility. It also facilitates easy backup and recovery of states.
 
-These design choices gives SONiC a great open ecosystem ([Community][SONiCLanding], [Workgroups][SONiCWG], [Devices][SONiCDevices]). Overall, the architecture of SONiC is illustrated in the following diagram:
+These design choices give SONiC a strong open ecosystem ([Community][SONiCLanding], [Workgroups][SONiCWG], [Devices][SONiCDevices]). Overall, the architecture of SONiC is illustrated in the following diagram:
 
 ![](assets/chapter-1/sonic-arch.png)
 
 _(Source: [SONiC Wiki - Architecture][SONiCArch])_
 
-Of course, this design has some drawbacks, such as relative large disk usage. However, with the availability of storage space and various methods to address this issue, it is not a significant concern.
+Of course, this design has some drawbacks, such as relatively large disk usage. However, with the availability of storage space and various methods to address this issue, it is not a significant concern.
 
 ## Future Direction
 
-Although switches have been around for many years, the development of cloud has raised higher demands and challenges for networks. These include intuitive requirements like increased bandwidth and capacity, as well as cutting-edge research such as in-band computing and edge-network convergence. These factors drive innovation among major vendors and research institutions. SONiC is no exception and continues to evolve to meet the growing demands.
+Although switches have been around for many years, the growth of cloud computing has raised greater demands and challenges for networks. These include obvious requirements such as increased bandwidth and capacity, as well as cutting-edge research areas like in-band computing and edge-network convergence. These factors drive innovation among major vendors and research institutions. SONiC is no exception and continues to evolve to meet the growing demands.
 
-To learn more about the future direction of SONiC, you can refer to its [Roadmap][SONiCPlanning]. If you are interested in the latest updates, you can also follow its workshops, such as the recent [OCP Global Summit 2022 - SONiC Workshop][SONiCWorkshop]. However, I won't go into detail here.
+To learn more about the future direction of SONiC, you can refer to its [Roadmap][SONiCPlanning]. If you are interested in the latest updates, you can also follow its workshops, such as the recent [OCP Global Summit 2022 - SONiC Workshop][SONiCWorkshop]. This guide does not go into those details.
 
 ## Acknowledgments
 
