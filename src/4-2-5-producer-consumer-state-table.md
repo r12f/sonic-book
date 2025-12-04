@@ -134,8 +134,8 @@ To illustrate, here is an example of enabling Port Ethernet0:
 [SONiCArch]: https://github.com/sonic-net/SONiC/wiki/Architecture
 [SONiCSWSS]: https://github.com/sonic-net/sonic-swss
 [SONiCSWSSCommon]: https://github.com/sonic-net/sonic-swss-common
-[RedisKeyspace]: https://redis.io/docs/manual/keyspace-notifications/
-[RedisTx]: https://redis.io/docs/manual/transactions/
+[RedisKeyspace]: https://redis.io/docs/latest/develop/pubsub/keyspace-notifications/
+[RedisTx]: https://redis.io/docs/latest/develop/using-commands/transactions/
 [RedisLuaAtomicity]: https://developer.redis.com/develop/java/spring/rate-limiting/fixed-window/reactive-lua/
-[RedisHash]: https://redis.io/docs/data-types/hashes/
-[RedisClientHandling]: https://redis.io/docs/reference/clients/
+[RedisHash]: https://redis.io/docs/latest/develop/data-types/hashes/
+[RedisClientHandling]: https://redis.io/docs/latest/develop/clients/

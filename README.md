@@ -2,7 +2,7 @@
 
 ![Build Pipeline](https://img.shields.io/github/actions/workflow/status/r12f/sonic-book/mdbook.yml)
 
-Version: [English](https://r12f.com/sonic-book/en/) | [Chinese, WIP](https://r12f.com/sonic-book/cn/)
+Version: [English](https://r12f.com/sonic-book/) | [Chinese, WIP](https://r12f.com/sonic-book/cn/)
 
 > What is SONiC?
 > 

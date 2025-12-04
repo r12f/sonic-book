@@ -55,7 +55,7 @@ In this repository, we can find:
 
 ### SAI/Platform Related Repositories
 
-Next is the Switch Abstraction Interface (SAI). [Although SAI was proposed by Microsoft and released version 0.1 in March 2015](https://www.opencompute.org/documents/switch-abstraction-interface-ocp-specification-v0-2-pdf), [by September 2015, before SONiC had even released its first version, it was already accepted by OCP as a public standard](https://azure.microsoft.com/en-us/blog/switch-abstraction-interface-sai-officially-accepted-by-the-open-compute-project-ocp/). This shows how quickly SONiC and SAI was getting supports from the community and vendors.
+Next is the Switch Abstraction Interface (SAI). [Although SAI was proposed by Microsoft and released version 0.1 in March 2015](https://www.opencompute.org/documents/switch-abstraction-interface-ocp-specification-v0-2-pdf), by September 2015, before SONiC had even released its first version, it was already accepted by OCP as a public standard. This shows how quickly SONiC and SAI was getting supports from the community and vendors.
 
 Overall, the SAI code is divided into two parts:
 
